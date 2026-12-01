@@ -23,6 +23,7 @@
     "typescript": "^5.0.0"
   },
   "overrides": {
-    "cross-spawn": "^7.1.2"
+    "cross-spawn": "^7.1.2",
+    "proxy-addr": "^2.0.8"
   }
 }
