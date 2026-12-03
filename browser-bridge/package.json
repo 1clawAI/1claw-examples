@@ -9,7 +9,7 @@
     "demo": "npx tsx src/demo.ts"
   },
   "dependencies": {
-    "@1claw/browser-bridge": "^0.2.0",
+    "@1claw/browser-bridge": "^0.3.0",
     "puppeteer-core": "^25.9.0"
   },
   "devDependencies": {
