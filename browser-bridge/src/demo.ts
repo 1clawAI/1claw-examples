@@ -1,5 +1,5 @@
 #!/usr/bin/env -S npx tsx
-// Copyright (C) 2026 1Claw
+// Copyright (C) 2026 1Claw Enterprises, Inc.
 // SPDX-License-Identifier: Apache-2.0
 
 /**
